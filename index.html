@@ -3,34 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Calculator UI Design</title>
+    <title>Basic Calculator</title>
     <link rel="stylesheet" href="CSS/style.css" />
   </head>
   <body>
-    <form class="calculator" name="calc">
-      <input class="value" type="text" name="txt" readonly="" />
-      <span class="num clear" onclick="document.calc.txt.value =''">c</span>
-      <span class="num" onclick="document.calc.txt.value +='/'">/</span>
-      <span class="num" onclick="document.calc.txt.value +='*'">*</span>
-      <span class="num" onclick="document.calc.txt.value +='7'">7</span>
-      <span class="num" onclick="document.calc.txt.value +='8'">8</span>
-      <span class="num" onclick="document.calc.txt.value +='9'">9</span>
-      <span class="num" onclick="document.calc.txt.value +='-'">-</span>
-      <span class="num" onclick="document.calc.txt.value +='4'">4</span>
-      <span class="num" onclick="document.calc.txt.value +='5'">5</span>
-      <span class="num" onclick="document.calc.txt.value +='6'">6</span>
-      <span class="num plus" onclick="document.calc.txt.value +='+'">+</span>
-      <span class="num" onclick="document.calc.txt.value +='1'">1</span>
-      <span class="num" onclick="document.calc.txt.value +='2'">2</span>
-      <span class="num" onclick="document.calc.txt.value +='3'">3</span>
-      <span class="num" onclick="document.calc.txt.value +='0'">0</span>
-      <span class="num" onclick="document.calc.txt.value +='00'">00</span>
-      <span class="num" onclick="document.calc.txt.value +='.'">.</span>
-      <span
-        class="num equal"
-        onclick="document.calc.txt.value =eval(calc.txt.value)"
-        >=</span
-      >
-    </form>
+    <main class="calculator">
+      <input class="value" type="text" readonly aria-label="Sum" />
+      <p class="message" role="status"></p>
+      <button type="button" class="num clear" data-key="clear" aria-label="Clear">C</button>
+      <button type="button" class="num" data-key="back" aria-label="Delete last">⌫</button>
+      <button type="button" class="num" data-key="/" aria-label="Divide">÷</button>
+      <button type="button" class="num" data-key="*" aria-label="Multiply">×</button>
+      <button type="button" class="num" data-key="7">7</button>
+      <button type="button" class="num" data-key="8">8</button>
+      <button type="button" class="num" data-key="9">9</button>
+      <button type="button" class="num" data-key="-" aria-label="Minus">−</button>
+      <button type="button" class="num" data-key="4">4</button>
+      <button type="button" class="num" data-key="5">5</button>
+      <button type="button" class="num" data-key="6">6</button>
+      <button type="button" class="num plus" data-key="+" aria-label="Plus">+</button>
+      <button type="button" class="num" data-key="1">1</button>
+      <button type="button" class="num" data-key="2">2</button>
+      <button type="button" class="num" data-key="3">3</button>
+      <button type="button" class="num" data-key="0">0</button>
+      <button type="button" class="num" data-key="00">00</button>
+      <button type="button" class="num" data-key="." aria-label="Decimal point">.</button>
+      <button type="button" class="num equal" data-key="=" aria-label="Equals">=</button>
+    </main>
+    <script src="JS/calc.js"></script>
+    <script src="JS/page.js"></script>
   </body>
 </html>

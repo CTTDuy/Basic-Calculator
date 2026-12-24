@@ -15,17 +15,29 @@ body {
 .calculator {
   position: relative;
   display: grid;
+  grid-template-columns: repeat(4, 60px);
 }
 .calculator .value {
   grid-column: span 4;
-  height: 100px;
+  width: 100%;
+  height: 80px;
   text-align: right;
   border: none;
   outline: none;
   padding: 10px;
-  font-size: 18px;
+  font-size: 24px;
 }
-.calculator span {
+.calculator .message {
+  grid-column: span 4;
+  height: 28px;
+  padding: 0 10px;
+  text-align: right;
+  line-height: 28px;
+  font-size: 14px;
+  color: #b3261e;
+  background: #fff;
+}
+.calculator button {
   display: grid;
   width: 60px;
   height: 60px;
@@ -33,26 +45,30 @@ body {
   background: #0c2835;
   place-items: center;
   border: 1px solid rgba(0, 0, 0, 0.1);
+  font-size: 18px;
+  cursor: pointer;
 }
-.calculator span:active {
+.calculator button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: -3px;
+}
+.calculator button:active {
   background: #184f69;
   color: #111;
 }
-.calculator span.clear {
-  grid-column: span 2;
-  width: 120px;
+.calculator button.clear {
   background: #d84545;
 }
-.calculator span.plus {
+.calculator button.plus {
   grid-row: span 2;
   height: 120px;
 }
-.calculator span.equal {
+.calculator button.equal {
   background: #03b1ff;
 }
-.calculator span.equal:active {
+.calculator button.equal:active {
   background: #3cc3ff;
 }
-.calculator span.clear:active {
+.calculator button.clear:active {
   background: #c53535;
 }
