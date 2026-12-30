@@ -1,5 +1,7 @@
 # Basic Calculator
 
+[![Tests](https://github.com/CTTDuy/Basic-Calculator/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/CTTDuy/Basic-Calculator/actions/workflows/tests.yml?query=branch%3Amaster)
+
 A small calculator in plain HTML, CSS and JavaScript. Open `index.html` in a browser; there is nothing to install.
 
 - Adds, subtracts, multiplies and divides, in the right order: `2+3*4` is 14.
